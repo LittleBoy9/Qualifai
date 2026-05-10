@@ -1,0 +1,22 @@
+{
+  "name": "qualifai",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w @qualifai/web",
+    "dev:widget": "npm run dev -w @qualifai/widget",
+    "dev:api": "npm run dev -w @qualifai/api",
+    "build": "npm run build -ws",
+    "check": "npm run check -ws",
+    "test:e2e": "playwright test",
+    "test:e2e:web": "playwright test -c playwright.web.config.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^22.15.30"
+  }
+}
